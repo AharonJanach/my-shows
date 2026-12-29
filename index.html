@@ -1,11 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>הסדרות שלי</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
 <body>
-    אנחנו מתחילים
+    <h1>הסדרות שלי</h1>
+    <form id="search-form">
+        <label for="search-input">חיפוש סדרה</label>
+        <input type="text" id="search-input">
+        <button type="submit">חפש</button>
+    </form>
+    <select id="genre-select">
+        <option value="all">כל הז'אנרים</option>
+    </select>
+    <p id="status"></p>
+    <div is="shows"></div>
 </body>
 </html>
