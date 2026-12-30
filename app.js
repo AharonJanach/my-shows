@@ -13,7 +13,7 @@ async function loadShows() {
         shows = await res.json();
         message = "";
     } catch (error) {
-        message = "לא הצלחנו לטעון את הסדרות, נסה שוב אוחר יותר";
+        message = "לא הצלחנו לטעון את הסדרות, נסה שוב מאוחר יותר";
     }
         render();
 }
@@ -28,9 +28,16 @@ function render(){
     if (shows.length > 0 && visibleShows.length === 0){
         statusE1.textContent = "לא נמצאו סדרות מתאימות"
     }
+    const rated = visibleShows.filter(show => show.rating.average !== null);
+    const sum = rated.reduce((total, show) => total + show.rating.average, 0);
+    const averageE1 = document.querySelector("#average");
+    averageE1.textContent = "";
+    if (rated.length){
+        averageE1.textContent = `דירוג ממוצע: ${(sum / rated.length).toFixed(1)}`;
+    }
     const cards = visibleShows.map(show => `
         <div class="card">
-        <img src="${show.image.medium}" alt="${show.name}">
+        <img src="${show.image?.medium ?? ""}" alt="${show.name}">
         <h2>${show.name}</h2>
         <p>דירוג: ${show.rating.average ?? "אין דירוג"}</p>
         <p>${show.genres.join(", ")}</p>
