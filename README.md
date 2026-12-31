@@ -18,5 +18,6 @@ The data comes from the [TVmaze API]
 
 HTML, CSS and JavaScript, with no external libraries.
 
-## Live with
-The link will be added after deploing with netlify. 
+## Live site
+
+[aharon-my-shows.netlify.app](https://aharon-my-shows.netlify.app)
