@@ -8,12 +8,12 @@ async function loadShows() {
     try{
         const res = await fetch("https://api.tvmaze.com/shows");
         if (!res.ok){
-            throw new Error("The server returnd an error");
+            throw new Error("The server returned an error");
         }
         shows = await res.json();
         message = "";
     } catch (error) {
-        message = "could not load the shows. Please try again later.";
+        message = "Could not load the shows. Please try again later.";
     }
         render();
 }

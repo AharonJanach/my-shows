@@ -1,18 +1,17 @@
 # My shows
 
-A web app that display TV shows, with an image, rating and genres for each one.
+A web app that displays TV shows, with an image, rating and genres for each one.
 
 ## Features
 
-- Swarch shows by name
+- Search shows by name
 - Filter shows by genre
 - See the average rating of the shows on screen
 - Works on desktop and mobile
 
 ## Data source 
 
-The data comes from the [TVmaze API]
-(https://www.tvmaze.com/api), which is free and need no key.
+The data comes from the [TVmaze API](https://www.tvmaze.com/api), which is free and needs no key.
 
 ## Built with
 
