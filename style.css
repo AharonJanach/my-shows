@@ -1,3 +1,66 @@
 body {
-    background: lightblue;
+    background: #14181f;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+#shows {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.card {
+    width: 210px;
+    background: #222936;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.card img {
+    width: 100%;
+}
+.card h2 {
+    font-size: 18px;
+    margin: 10px;
+}
+.card p{
+    font-size: 14px;
+    margin: 10px;
+    color: #b8c0cc;
+}
+input, button, select {
+    font-size: 16px;
+    padding: 10px 14px;
+    margin: 5px;
+    border: 1px solid #3a4456;
+    border-radius: 8px;
+    background: #222936;
+    color: white;
+}
+button {
+    background: #f5b301;
+    color: #14181f;
+    font-weight: bold;
+    cursor: pointer;
+}
+#average {
+    color: #f5b301;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    input, button, select {
+        width: 90%;
+        box-sizing: border-box;
+    }
+    #show {
+        gap: 12px;
+    }
+    .card {
+        width: calc(50% - 6px);
+    }
 }
